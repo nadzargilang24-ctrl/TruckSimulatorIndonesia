@@ -1,0 +1,1 @@
+Scene bootstrap prototipe dibuat melalui GameBootstrap. Untuk mengaktifkannya, buat GameObject kosong bernama Bootstrap pada scene dan pasang komponen GameBootstrap. Kontrol keyboard prototipe: W/S maju-mundur, A/D belok. Untuk Android, kontrol layar sentuh perlu ditambahkan pada tahap berikutnya.
